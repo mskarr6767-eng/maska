@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مسكة | مخمريات فاخرة</title>
+<meta name="description" content="مسكة للعطور: مخمريات فاخرة بأسعار واضحة. اطلب العطر أو اطلب عرض سعر مباشرة عبر واتساب.">
+<link rel="icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        fontFamily: { cairo: ['Cairo', 'sans-serif'] },
+        colors: {
+          maska: { DEFAULT: '#154f4d', deep: '#0d3836', mid: '#1c625f' },
+          gold: { DEFAULT: '#d4a843', light: '#f3e08a', dark: '#b8892b' },
+          ivory: '#f8f2e2'
+        }
+      }
+    }
+  }
+</script>
+<style>
+  html { scroll-behavior: smooth; scroll-padding-top: 84px; }
+  body { font-family: 'Cairo', sans-serif; background: #f8f2e2; color: #0d3836; }
+  .gold-text { background: linear-gradient(180deg, #f3e08a 0%, #d4a843 60%, #b8892b 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .gold-btn { background: linear-gradient(180deg, #f3e08a, #d4a843); color: #0d3836; font-weight: 700; transition: transform .15s, box-shadow .15s; }
+  .gold-btn:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(212,168,67,.35); }
+  .outline-btn { border: 1.5px solid #d4a843; color: #f3e08a; font-weight: 700; transition: background .15s; }
+  .outline-btn:hover { background: rgba(212,168,67,.15); }
+  .ring-gold { box-shadow: 0 0 0 3px #154f4d, 0 0 0 5px #d4a843; }
+  :focus-visible { outline: 3px solid #d4a843; outline-offset: 2px; }
+  .chip { border: 1.5px solid #c9d6d4; background: #fff; transition: all .15s; cursor: pointer; }
+  .chip[aria-pressed="true"] { border-color: #d4a843; background: #d4a843; color: #0d3836; font-weight: 700; }
+  .hero-in { animation: rise .9s ease-out both; }
+  @keyframes rise { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+  @media (prefers-reduced-motion: reduce) { .hero-in { animation: none; } html { scroll-behavior: auto; } }
+</style>
+</head>
+<body class="font-cairo antialiased">
+
+<!-- شريط الإعلان -->
+<div class="bg-maska-deep text-gold-light text-center text-sm py-2 px-3">
+  الشحن خلال 4 أيام بحد أقصى · اطلب عرض سعر للكميات
+</div>
+
+<!-- الهيدر -->
+<header class="sticky top-0 z-40 bg-maska border-b border-gold/40">
+  <div class="max-w-6xl mx-auto flex items-center justify-between px-4 h-[68px]">
+    <a href="#top" class="flex items-center gap-3" aria-label="مسكة - الرئيسية">
+      <img src="logo.png" alt="شعار مسكة" class="h-12 w-12 rounded-full object-cover">
+      <span class="text-2xl font-black gold-text leading-none">مسكة</span>
+    </a>
+    <nav class="hidden md:flex items-center gap-8 text-ivory font-semibold" aria-label="التنقل">
+      <a href="#type" class="hover:text-gold-light">نوع العطر</a>
+      <a href="#prices" class="hover:text-gold-light">الأسعار</a>
+      <a href="#quote" class="hover:text-gold-light">طلب عرض سعر</a>
+      <a href="#contact" class="hover:text-gold-light">تواصل معنا</a>
+    </nav>
+    <div class="flex items-center gap-2">
+      <a href="#quote" class="gold-btn rounded-full px-5 py-2 text-sm hidden sm:inline-block">اطلب عرض سعر</a>
+      <button id="menuBtn" class="md:hidden text-gold-light p-2" aria-label="القائمة" aria-expanded="false" aria-controls="mobileNav">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+  <nav id="mobileNav" class="hidden md:hidden bg-maska-deep text-ivory font-semibold px-4 pb-4 space-y-1" aria-label="قائمة الجوال">
+    <a href="#type" class="block py-2 border-b border-gold/20">نوع العطر</a>
+    <a href="#prices" class="block py-2 border-b border-gold/20">الأسعار</a>
+    <a href="#quote" class="block py-2 border-b border-gold/20">طلب عرض سعر</a>
+    <a href="#contact" class="block py-2">تواصل معنا</a>
+  </nav>
+</header>
+
+<main id="top">
+
+<!-- البانر الرئيسي -->
+<section class="relative overflow-hidden bg-maska text-ivory">
+  <svg class="absolute -left-24 -bottom-24 opacity-[.08] w-[420px] h-[420px] text-gold" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width=".6" aria-hidden="true">
+    <path d="M50 8 C60 28 60 44 50 62 C40 44 40 28 50 8Z"/><path d="M50 62 C34 56 24 44 22 28 C38 32 48 44 50 62Z"/><path d="M50 62 C66 56 76 44 78 28 C62 32 52 44 50 62Z"/><path d="M50 62 C28 64 14 56 6 42 C24 40 40 48 50 62Z"/><path d="M50 62 C72 64 86 56 94 42 C76 40 60 48 50 62Z"/>
+  </svg>
+  <div class="max-w-6xl mx-auto px-4 py-14 md:py-20 grid md:grid-cols-2 gap-10 items-center">
+    <div class="hero-in">
+      <span class="inline-block rounded-full bg-gold-light text-maska-deep text-sm font-bold px-4 py-1 mb-5">عطور مخمرية فاخرة</span>
+      <h1 class="text-4xl md:text-6xl font-black leading-[1.25] mb-5"><span class="gold-text">مسكة</span><br>أثر العطر يسبقك</h1>
+      <p class="text-lg text-ivory/85 max-w-md mb-8 leading-8">مخمريات مركّزة تدوم على الجلد والملابس، بتركيبات شرقية دافئة وأسعار واضحة لكل عطر.</p>
+      <div class="flex flex-wrap gap-3">
+        <a href="#quote" data-pick="" class="gold-btn rounded-full px-8 py-3 text-lg">اطلب العطر</a>
+        <a href="#quote" class="outline-btn rounded-full px-8 py-3 text-lg">اطلب عرض سعر</a>
+      </div>
+    </div>
+    <div class="flex justify-center">
+      <div class="relative">
+        <img src="logo.png" alt="مسكة" class="w-64 h-64 md:w-80 md:h-80 rounded-full object-cover ring-gold">
+        <span class="absolute -top-2 -right-2 grid place-items-center w-16 h-16 rounded-full bg-orange-600 text-white font-black text-sm text-center leading-tight rotate-12 shadow-lg">خصم<br>25%</span>
+      </div>
+    </div>
+  </div>
+  <div class="h-2 bg-gradient-to-l from-gold-dark via-gold-light to-gold-dark"></div>
+</section>
+
+<!-- نوع العطر -->
+<section id="type" class="max-w-6xl mx-auto px-4 py-14 md:py-20">
+  <div class="grid md:grid-cols-5 gap-10 items-start">
+    <div class="md:col-span-3">
+      <h2 class="text-3xl md:text-4xl font-black text-maska mb-2">مخمريات مسكة</h2>
+      <div class="flex items-center gap-1 text-gold-dark mb-5" aria-label="تقييم 5 نجوم">★★★★★ <span class="text-sm text-maska/70 mr-2">تقييم العملاء</span></div>
+      <p class="text-lg leading-9 text-maska-deep/90 mb-6">المخمرية عطر يُصنع بخلط الزيوت والعود والمسك ثم يُترك ليتخمّر، فتنضج الرائحة وتثبت لساعات طويلة. كل عطر عندنا يُجهَّز بالكمية التي تطلبها.</p>
+      <ul class="space-y-3 text-lg">
+        <li class="flex gap-3"><span class="text-gold-dark">◆</span> ثبات عالٍ على الجلد والملابس</li>
+        <li class="flex gap-3"><span class="text-gold-dark">◆</span> رائحة تتطور وتزداد دفئاً مع الوقت</li>
+        <li class="flex gap-3"><span class="text-gold-dark">◆</span> هدية مناسبة للأعياد والخطوبة والأعراس</li>
+        <li class="flex gap-3"><span class="text-gold-dark">◆</span> عبوات قابلة للتغليف كهدية</li>
+      </ul>
+    </div>
+    <aside class="md:col-span-2 rounded-3xl bg-maska text-ivory p-6 border border-gold/50">
+      <p class="font-bold text-gold-light mb-3">اختر نوع التغليف</p>
+      <div class="flex flex-wrap gap-2" id="packChips">
+        <button type="button" class="chip rounded-lg px-4 py-2 text-sm text-maska-deep" aria-pressed="true">شنطة كرافت مع الكارت مجاناً</button>
+        <button type="button" class="chip rounded-lg px-4 py-2 text-sm text-maska-deep" aria-pressed="false">بوكس قطيفة</button>
+        <button type="button" class="chip rounded-lg px-4 py-2 text-sm text-maska-deep" aria-pressed="false">بوكس مضيء</button>
+        <button type="button" class="chip rounded-lg px-4 py-2 text-sm text-maska-deep" aria-pressed="false">بوكس ورد فاخر</button>
+      </div>
+      <p class="text-sm text-ivory/70 mt-4">اختيارك يُرسل مع طلبك.</p>
+    </aside>
+  </div>
+</section>
+
+<!-- أسعار العطور -->
+<section id="prices" class="bg-white border-y border-gold/30">
+  <div class="max-w-6xl mx-auto px-4 py-14 md:py-20">
+    <div class="mb-10">
+      <h2 class="text-3xl md:text-4xl font-black text-maska mb-2">سعر كل عطر</h2>
+      <p class="text-maska/70">الأسعار بالجنيه المصري.</p>
+    </div>
+    <div id="grid" class="grid grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6"></div>
+  </div>
+</section>
+
+<!-- نموذج طلب عرض السعر -->
+<section id="quote" class="bg-maska text-ivory">
+  <div class="max-w-3xl mx-auto px-4 py-14 md:py-20">
+    <h2 class="text-3xl md:text-4xl font-black gold-text mb-2">طلب عرض سعر</h2>
+    <p class="text-ivory/80 mb-8">املأ البيانات وسيُفتح واتساب برسالة جاهزة نرد عليك منها.</p>
+    <form id="quoteForm" class="grid sm:grid-cols-2 gap-4 bg-maska-deep rounded-3xl p-6 md:p-8 border border-gold/40" novalidate>
+      <label class="block">
+        <span class="block mb-1 font-semibold">الاسم</span>
+        <input id="fName" required class="w-full rounded-xl px-4 py-3 text-maska-deep bg-ivory" autocomplete="name">
+      </label>
+      <label class="block">
+        <span class="block mb-1 font-semibold">رقم الهاتف</span>
+        <input id="fPhone" required type="tel" inputmode="tel" dir="ltr" class="w-full rounded-xl px-4 py-3 text-maska-deep bg-ivory text-right" autocomplete="tel">
+      </label>
+      <label class="block">
+        <span class="block mb-1 font-semibold">العطر</span>
+        <select id="fPerfume" class="w-full rounded-xl px-4 py-3 text-maska-deep bg-ivory"></select>
+      </label>
+      <label class="block">
+        <span class="block mb-1 font-semibold">الكمية</span>
+        <input id="fQty" type="number" min="1" value="1" class="w-full rounded-xl px-4 py-3 text-maska-deep bg-ivory">
+      </label>
+      <label class="block sm:col-span-2">
+        <span class="block mb-1 font-semibold">ملاحظات</span>
+        <textarea id="fNote" rows="3" class="w-full rounded-xl px-4 py-3 text-maska-deep bg-ivory" placeholder="مناسبة الهدية أو أي تفاصيل أخرى"></textarea>
+      </label>
+      <p id="fErr" class="sm:col-span-2 text-orange-300 text-sm hidden" role="alert">اكتب الاسم ورقم الهاتف أولاً.</p>
+      <button type="submit" class="gold-btn sm:col-span-2 rounded-full py-3 text-lg">أرسل الطلب عبر واتساب</button>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<!-- الفوتر -->
+<footer id="contact" class="bg-maska-deep text-ivory border-t-4 border-gold">
+  <div class="max-w-6xl mx-auto px-4 py-12 grid md:grid-cols-3 gap-10">
+    <div>
+      <div class="flex items-center gap-3 mb-4">
+        <img src="logo.png" alt="شعار مسكة" class="h-14 w-14 rounded-full object-cover">
+        <span class="text-3xl font-black gold-text">مسكة</span>
+      </div>
+      <p class="text-ivory/75 leading-8">مخمريات فاخرة، تُجهَّز بعناية وتصلك خلال 4 أيام بحد أقصى.</p>
+    </div>
+    <div>
+      <h3 class="font-bold text-gold-light mb-4 text-lg">روابط سريعة</h3>
+      <ul class="space-y-2">
+        <li><a href="#type" class="hover:text-gold-light">نوع العطر</a></li>
+        <li><a href="#prices" class="hover:text-gold-light">سعر كل عطر</a></li>
+        <li><a href="#quote" class="hover:text-gold-light">طلب عرض سعر</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3 class="font-bold text-gold-light mb-4 text-lg">تواصل معنا</h3>
+      <ul class="space-y-2">
+        <li><a id="waLink" href="#" target="_blank" rel="noopener" class="hover:text-gold-light">واتساب: <span dir="ltr">+249 13087377</span></a></li>
+        <li><a id="igLink" href="#" target="_blank" rel="noopener" class="hover:text-gold-light">إنستجرام: mascka.83135911</a></li>
+        <li><a id="mailLink" href="#" class="hover:text-gold-light">البريد: <span id="mailTxt" dir="ltr"></span></a></li>
+        <li>العنوان: المنيا</li>
+      </ul>
+    </div>
+  </div>
+  <p class="text-center text-sm text-ivory/60 py-4 border-t border-gold/20">© <span id="yr"></span> مسكة. جميع الحقوق محفوظة.</p>
+</footer>
+
+<!-- زر واتساب عائم -->
+<a id="waFloat" href="#" target="_blank" rel="noopener" aria-label="تواصل عبر واتساب"
+   class="fixed bottom-5 left-5 z-50 w-14 h-14 rounded-full grid place-items-center gold-btn shadow-xl">
+  <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20l1.200-5A8.500 8.500 0 1 1 21 11.500Z"/><path d="M9 8.500c0 3 2.500 5.500 5.500 5.500l1-1.500-2-1-.8.800c-.8-.4-1.500-1.100-1.900-1.900l.8-.8-1-2L9 8.500Z"/></svg>
+</a>
+
+<script>
+/* ===== إعدادات العميل: عدّل هنا فقط ===== */
+const CONFIG = {
+  whatsapp: '24913087377',
+  instagram: 'https://www.instagram.com/mascka.83135911?fqnt=MTNxNzlzbmY3ZnJhNg==',
+  email: 'info@example.com',          // ← ضع إيميل مسكة هنا
+  currency: 'ج.م'
+};
+/* قائمة العطور: غيّر الأسماء والأسعار وأضف أو احذف حسب عددها.
+   old = السعر قبل الخصم (اتركه '' إن لم يوجد خصم) */
+const PERFUMES = [
+  { name: 'مخمرية العود الملكي',   note: 'عود ومسك دافئ',    price: 299, old: 400 },
+  { name: 'مخمرية المسك الأبيض',  note: 'مسك نقي وهادئ',    price: 249, old: 330 },
+  { name: 'مخمرية العنبر',        note: 'عنبر وفانيليا',     price: 279, old: '' },
+  { name: 'مخمرية الورد الطائفي', note: 'ورد وعود خفيف',    price: 319, old: 420 },
+  { name: 'مخمرية الصندل',        note: 'صندل وخشب كريمي',  price: 259, old: '' },
+  { name: 'مخمرية الليل',         note: 'عود وبخور ثقيل',   price: 349, old: 450 }
+];
+/* ======================================= */
+
+const $ = id => document.getElementById(id);
+const fmt = n => Number(n).toLocaleString('ar-EG');
+const wa = txt => `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(txt)}`;
+
+// بطاقات الأسعار
+$('grid').innerHTML = PERFUMES.map((p, i) => `
+  <article class="relative rounded-2xl border border-gold/50 bg-ivory p-4 md:p-5 flex flex-col">
+    ${p.old ? `<span class="absolute top-3 left-3 z-10 bg-orange-600 text-white text-xs font-bold rounded-full px-2 py-1">-${Math.round((1 - p.price / p.old) * 100)}%</span>` : ''}
+    <div class="aspect-square rounded-xl bg-maska grid place-items-center mb-4">
+      <img src="logo.png" alt="" class="w-2/3 rounded-full opacity-90">
+    </div>
+    <h3 class="font-bold text-lg leading-snug">${p.name}</h3>
+    <p class="text-sm text-maska/70 mb-3">${p.note}</p>
+    <div class="mt-auto">
+      <div class="flex items-baseline flex-wrap gap-x-2 mb-3">
+        <span class="text-xl font-black text-red-700">${fmt(p.price)} ${CONFIG.currency}</span>
+        ${p.old ? `<s class="text-sm text-maska/50">${fmt(p.old)}</s>` : ''}
+      </div>
+      <a href="#quote" data-pick="${i}" class="gold-btn block text-center rounded-full py-2">اطلب العطر</a>
+    </div>
+  </article>`).join('');
+
+// قائمة العطور في النموذج
+$('fPerfume').innerHTML = PERFUMES.map((p, i) => `<option value="${i}">${p.name} - ${fmt(p.price)} ${CONFIG.currency}</option>`).join('');
+
+// أزرار "اطلب العطر" تحدد العطر ثم تنتقل للنموذج
+document.querySelectorAll('[data-pick]').forEach(a => a.addEventListener('click', () => {
+  if (a.dataset.pick !== '') $('fPerfume').value = a.dataset.pick;
+  setTimeout(() => $('fName').focus({ preventScroll: true }), 700);
+}));
+
+// اختيار التغليف
+let pack = 'شنطة كرافت مع الكارت مجاناً';
+document.querySelectorAll('#packChips .chip').forEach(c => c.addEventListener('click', () => {
+  document.querySelectorAll('#packChips .chip').forEach(x => x.setAttribute('aria-pressed', 'false'));
+  c.setAttribute('aria-pressed', 'true');
+  pack = c.textContent.trim();
+}));
+
+// إرسال النموذج إلى واتساب
+$('quoteForm').addEventListener('submit', e => {
+  e.preventDefault();
+  const name = $('fName').value.trim(), phone = $('fPhone').value.trim();
+  $('fErr').classList.toggle('hidden', !!(name && phone));
+  if (!name || !phone) return;
+  const p = PERFUMES[$('fPerfume').value];
+  const msg = `طلب عرض سعر من موقع مسكة\nالاسم: ${name}\nالهاتف: ${phone}\nالعطر: ${p.name} (${p.price} ${CONFIG.currency})\nالكمية: ${$('fQty').value}\nالتغليف: ${pack}\nملاحظات: ${$('fNote').value.trim() || '-'}`;
+  window.open(wa(msg), '_blank', 'noopener');
+});
+
+// روابط التواصل
+$('waLink').href = $('waFloat').href = wa('مرحباً مسكة، أريد الاستفسار عن العطور');
+$('igLink').href = CONFIG.instagram;
+$('mailLink').href = 'mailto:' + CONFIG.email;
+$('mailTxt').textContent = CONFIG.email;
+$('yr').textContent = new Date().getFullYear();
+
+// قائمة الجوال
+$('menuBtn').addEventListener('click', e => {
+  const open = $('mobileNav').classList.toggle('hidden') === false;
+  e.currentTarget.setAttribute('aria-expanded', open);
+});
+$('mobileNav').querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+  $('mobileNav').classList.add('hidden'); $('menuBtn').setAttribute('aria-expanded', 'false');
+}));
+</script>
+</body>
+</html>
